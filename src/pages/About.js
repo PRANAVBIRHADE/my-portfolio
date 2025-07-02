@@ -26,13 +26,6 @@ const About = ({ setAccent }) => {
     <Reveal>
       <AnimatedBackground />
       <VStack spacing={10} align="center" py={10} px={4}>
-        {/* Video Intro Placeholder */}
-        <Box w="full" maxW="2xl" aspectRatio={16/9} bg="gray.800" borderRadius="lg" boxShadow="md" display="flex" alignItems="center" justifyContent="center" mb={6}>
-          <Text color="gray.400" fontSize="lg" textAlign="center">
-            [Video Intro Placeholder]<br/>
-            Add your own video by replacing this Box with a <code>&lt;video&gt;</code> tag or an embedded YouTube/Vimeo iframe.
-          </Text>
-        </Box>
         <MotionAvatar
           size="2xl"
           name="PRANAV BIRHADE"
