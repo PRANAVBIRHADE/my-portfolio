@@ -10,6 +10,7 @@ const navLinks = [
   { name: 'Skills', path: '/skills' },
   { name: 'Projects', path: '/projects' },
   { name: 'Services', path: '/services' },
+  { name: 'Pricing', path: '/pricing' },
   { name: 'Testimonials', path: '/testimonials' },
   { name: 'Blog', path: '/blog' },
   { name: 'Snippets', path: '/snippets' },

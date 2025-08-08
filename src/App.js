@@ -12,6 +12,7 @@ import About from './pages/About';
 import Skills from './pages/Skills';
 import Projects from './pages/Projects';
 import Services from './pages/Services';
+import Pricing from './pages/Pricing';
 import Testimonials from './pages/Testimonials';
 import Blog from './pages/Blog';
 import Contact from './pages/Contact';
@@ -37,6 +38,7 @@ function AnimatedRoutes({ accent, setAccent }) {
           <Route path="/skills" element={<Skills accent={accent} />} />
           <Route path="/projects" element={<Projects accent={accent} />} />
           <Route path="/services" element={<Services accent={accent} />} />
+          <Route path="/pricing" element={<Pricing />} />
           <Route path="/testimonials" element={<Testimonials accent={accent} />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/contact" element={<Contact />} />

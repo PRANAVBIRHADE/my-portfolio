@@ -126,40 +126,58 @@ const Home = ({ accent }) => {
             </MotionButton>
           ))}
         </HStack>
-        <MotionButton
-          as={RouterLink}
-          to="/projects"
-          colorScheme={accent}
-          size="lg"
-          px={8}
-          py={6}
-          fontWeight="bold"
-          fontSize="xl"
-          borderRadius="full"
-          boxShadow="lg"
-          whileHover={{ scale: 1.05 }}
-          whileTap={{ scale: 0.98 }}
-        >
-          View My Work
-        </MotionButton>
-        <MotionButton
-          as="a"
-          href="/resume.pdf"
-          download
-          leftIcon={<FaDownload />}
-          colorScheme={accent}
-          size="lg"
-          px={8}
-          py={6}
-          fontWeight="bold"
-          fontSize="xl"
-          borderRadius="full"
-          boxShadow="lg"
-          whileHover={{ scale: 1.05 }}
-          whileTap={{ scale: 0.98 }}
-        >
-          Download Resume
-        </MotionButton>
+        <HStack spacing={4} wrap="wrap" justify="center">
+          <MotionButton
+            as={RouterLink}
+            to="/projects"
+            colorScheme={accent}
+            size="lg"
+            px={8}
+            py={6}
+            fontWeight="bold"
+            fontSize="xl"
+            borderRadius="full"
+            boxShadow="lg"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.98 }}
+          >
+            View My Work
+          </MotionButton>
+          <MotionButton
+            as={RouterLink}
+            to="/pricing"
+            colorScheme="green"
+            size="lg"
+            px={8}
+            py={6}
+            fontWeight="bold"
+            fontSize="xl"
+            borderRadius="full"
+            boxShadow="lg"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.98 }}
+          >
+            Get Quote
+          </MotionButton>
+          <MotionButton
+            as="a"
+            href="/resume.pdf"
+            download
+            leftIcon={<FaDownload />}
+            colorScheme={accent}
+            size="lg"
+            px={8}
+            py={6}
+            fontWeight="bold"
+            fontSize="xl"
+            borderRadius="full"
+            boxShadow="lg"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.98 }}
+          >
+            Download Resume
+          </MotionButton>
+        </HStack>
         <GitHubStats />
         <SimpleGrid columns={{ base: 1, md: 3 }} spacing={6} w="full" maxW="3xl">
           <VStack bg={cardBg} p={6} borderRadius="lg" boxShadow="md" spacing={2} style={{ backdropFilter: 'blur(8px)' }}>

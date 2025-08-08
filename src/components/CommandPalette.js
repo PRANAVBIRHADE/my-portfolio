@@ -9,6 +9,7 @@ const commands = [
   { label: 'Skills', path: '/skills' },
   { label: 'Projects', path: '/projects' },
   { label: 'Services', path: '/services' },
+  { label: 'Pricing', path: '/pricing' },
   { label: 'Testimonials', path: '/testimonials' },
   { label: 'Blog', path: '/blog' },
   { label: 'Snippets', path: '/snippets' },

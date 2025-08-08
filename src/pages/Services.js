@@ -1,7 +1,8 @@
 import React from 'react';
-import { Box, Heading, VStack, SimpleGrid, Text, Icon, useColorModeValue } from '@chakra-ui/react';
-import { FaLaptopCode, FaServer, FaPaintBrush, FaSearch, FaTools } from 'react-icons/fa';
+import { Box, Heading, VStack, SimpleGrid, Text, Icon, useColorModeValue, Button } from '@chakra-ui/react';
+import { FaLaptopCode, FaServer, FaPaintBrush, FaSearch, FaTools, FaArrowRight } from 'react-icons/fa';
 import { motion } from 'framer-motion';
+import { Link as RouterLink } from 'react-router-dom';
 import Reveal from '../components/Reveal';
 import AnimatedBackground from '../components/AnimatedBackground';
 
@@ -43,6 +44,26 @@ const Services = ({ accent }) => {
             </Reveal>
           ))}
         </SimpleGrid>
+        
+        <Reveal>
+          <VStack spacing={6} textAlign="center">
+            <Text fontSize="lg" color={cardText} maxW="2xl">
+              Ready to bring your vision to life? Check out my competitive pricing packages 
+              and let's start building something amazing together.
+            </Text>
+            <Button
+              as={RouterLink}
+              to="/pricing"
+              colorScheme="purple"
+              size="lg"
+              rightIcon={<FaArrowRight />}
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              View Pricing Packages
+            </Button>
+          </VStack>
+        </Reveal>
       </VStack>
     </Reveal>
   );
