@@ -39,8 +39,8 @@ const Contact = () => {
             </VStack>
           </form>
           <VStack spacing={2} mt={8}>
-            <Text>Email: <Link href="mailto:pranav.birhade@gmail.com" color="purple.400">pranav.birhade@gmail.com</Link></Text>
-            <Text>Phone: <Link href="tel:+919876543210" color="purple.400">+91 98765 43210</Link></Text>
+            <Text>Email: <Link href="mailto:pranavbirhade358@gmail.com" color="purple.400">pranavbirhade358@gmail.com</Link></Text>
+            <Text>Phone: <Link href="tel:+917038763252" color="purple.400">+91 70387 63252</Link></Text>
             <HStack spacing={4} pt={2}>
               <Link href="https://linkedin.com/in/pranavbirhade" isExternal><Icon as={FaLinkedin} w={6} h={6} color="purple.400" /></Link>
               <Link href="https://github.com/pranavbirhade" isExternal><Icon as={FaGithub} w={6} h={6} color="purple.400" /></Link>

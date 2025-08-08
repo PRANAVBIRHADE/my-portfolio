@@ -29,7 +29,7 @@ const roles = [
 const socialLinks = [
   { icon: FaGithub, url: 'https://github.com/pranavbirhade', label: 'GitHub' },
   { icon: FaLinkedin, url: 'https://linkedin.com/in/pranavbirhade', label: 'LinkedIn' },
-  { icon: FaEnvelope, url: 'mailto:pranavbirhade@gmail.com', label: 'Email' },
+  { icon: FaEnvelope, url: 'mailto:pranavbirhade358@gmail.com', label: 'Email' },
 ];
 
 const techStack = [

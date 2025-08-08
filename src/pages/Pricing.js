@@ -99,13 +99,13 @@ const Pricing = () => {
       name: 'WhatsApp',
       icon: FaWhatsapp,
       color: 'green',
-      action: () => window.open('https://wa.me/919876543210?text=Hi! I\'m interested in your website development services.', '_blank')
+      action: () => window.open('https://wa.me/917038763252?text=Hi! I\'m interested in your website development services.', '_blank')
     },
     {
       name: 'Email',
       icon: FaEnvelope,
       color: 'blue',
-      action: () => window.open('mailto:pranav.birhade@gmail.com?subject=Website Development Inquiry', '_blank')
+      action: () => window.open('mailto:pranavbirhade358@gmail.com?subject=Website Development Inquiry', '_blank')
     }
   ];
 
